@@ -1,0 +1,30 @@
+*{
+	margin: 0px;
+	padding: 0px;
+}
+.main{
+	height: auto;
+	width: 100%;
+	float: left;
+}
+.main_menu{
+	height: 100px;
+	width: 100%;
+	float: left;
+}
+.main_menu img{
+	height: 80px;
+}
+.navbar-nav .active{
+	border-bottom: 2px solid red;
+}
+/*.nav-iem:{
+	border-bottom: :2px solid red;
+}*/
+.contact_banner{
+	height: 150px;
+	width: 100%;
+	float: left;
+	background-image: url(https://giniconstructions.com/assets/img/contact10.webp);
+background-size: cover;
+}

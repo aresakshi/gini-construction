@@ -1,0 +1,20 @@
+.about_us{
+	height: 200px;
+	float: left;
+}
+.main{
+	height: auto;
+	width: 100%;
+	float: left;
+}
+.main_menu{
+	height: 100px;
+	width: 100%;
+	float: left;
+}
+.main_menu img{
+	height: 50px;
+}
+.navbar-nav .active{
+	border-bottom: 2px solid red;
+}
